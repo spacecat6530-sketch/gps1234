@@ -373,7 +373,7 @@
 
       // 3D 모델
       gltfLoader.load(
-       o.modelFile,
+      cfg.modelFile,
         (gltf) => {
           if (entry.disposed) { disposeObject(gltf.scene); return; }
 
